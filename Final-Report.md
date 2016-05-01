@@ -5,7 +5,7 @@ In 1997 the patent for Bluetooth technology was filed. Since then, this inventio
 # WHAT I DID
 For this project, I took apart and modified the following remote controlled puppy toy for children:
 
-
+![](https://raw.githubusercontent.com/wiki/zachM94/Final-Project /71PdmmReM9L._SX425_.jpg)
 
 Originally, the device was controlled via an infrared remote controller. This controller had only two functions; tell the puppy to move forward and backward. What I did was rewired the DC motor to be controlled using a Bluetooth transceiver and my phone, rather than the infrared remote. In order to do this, I used an H-Bridge motor driver, a Bluetooth transceiver, and an Arduino Uno microcontroller. On top of this, I also wired a piezo speaker to the microcontroller, so that I could send it commands to play various sounds from my phone. The piezo speaker also allowed me to program a beeping sound for when the puppy is moving in reverse. By sending text command from my phone to the. 
 
