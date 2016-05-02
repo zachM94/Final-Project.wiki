@@ -34,13 +34,13 @@ The wiring of the Bluetooth module is very simple, since there are only four pin
 
 All the required wiring can easily be seen by looking at this diagram:
 
-![](https://raw.githubusercontent.com/wiki/zachM94/Final-Project /FinalSchem_bb.jpg)
+![](https://raw.githubusercontent.com/wiki/zachM94/Final-Project/FinalSchem_bb.jpg)
 
 Before:
-![](https://raw.githubusercontent.com/wiki/zachM94/Final-Project /before.jpg)
+![](https://raw.githubusercontent.com/wiki/zachM94/Final-Project/before.jpg)
 
 After:
-![](https://raw.githubusercontent.com/wiki/zachM94/Final-Project /After.jpg)
+![](https://raw.githubusercontent.com/wiki/zachM94/Final-Project/After.jpg)
 
 Complete:
-![](https://raw.githubusercontent.com/wiki/zachM94/Final-Project /Complete.jpg)
+![](https://raw.githubusercontent.com/wiki/zachM94/Final-Project/Complete.jpg)
