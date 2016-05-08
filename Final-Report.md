@@ -63,16 +63,68 @@ All the required wiring can easily be seen by looking at this diagram:
 After completing the project, I was very pleased with the resulting outcome. Everything that I wanted the puppy toy to do was accomplished. When working on this project, one of the biggest roadblock I hit was making the speaker beep as the toy went in reverse. The problem I had initially was I could not use a delay within my code to turn the beeping sound on and off. I had to find a solution to this problem that worked without using delay. In the code section I explain how I solved this problem. For the most part though, the programming and wiring of this device went rather smoothly. The main function that it had are as follows:
 
 1:  
--Move Forward
--Play an initial tone sequence when forward command is sent.
--Turn on the LED within the nose when the forward command is sent.
+ -Move Forward
+ -Play an initial tone sequence when forward command is sent.  
+ -Turn on the LED within the nose when the forward command is sent.
 
-2:
--Move Backward
--While moving backward play a beeping tone and blink the LED.
+2:  
+-Move Backward  
+-While moving backward play a beeping tone and blink the LED.  
 
-3:
--Stop the puppy from moving.
+3:  
+-Stop the puppy from moving.   
 
-4:
--Have the puppy play a musical note sequence when a specific command is sent.
+4:  
+-Have the puppy play a musical note sequence when a specific command is sent.  
+
+All these function can be seen working properly in my video demo.
+
+The Code
+While there were some struggles throughout the programming of this device, I was able to solve all the problems I had. In order to better explain the code I will show specific snippets and explain them.
+
+The Commands:
+
+
+
+    switch (command) {
+    case 'q': //Go forward
+      digitalWrite(dir1PinA, LOW);
+      digitalWrite(dir2PinA, HIGH);
+      for (int thisNote = 0; thisNote < 7; thisNote++) {
+        int noteDuration = 1000 / noteDurationFwT[thisNote];
+        tone(6, hobbit[thisNote], noteDuration);
+        int pauseBetweenNotes = noteDuration * 1.30;
+        digitalWrite(7, HIGH);
+        delay(pauseBetweenNotes);
+        digitalWrite(7, LOW);
+      }
+      beep = 0;
+      break;
+    
+    case 'w': //Go in reverse
+      digitalWrite(dir1PinA, HIGH);
+      digitalWrite(dir2PinA, LOW);
+      beep = 1;
+      break;
+
+    case 'e': //Stop motor
+      digitalWrite(dir1PinA, LOW);
+      digitalWrite(dir2PinA, LOW);
+      beep = 0;
+      break;
+  
+    case 'h': //play beginning of concerning hobbits
+      for (int thisNote = 0; thisNote < 20; thisNote++) {
+        int noteDuration = 1000 / noteDurationHob[thisNote];
+        tone(6, hobbit[thisNote], noteDuration);
+        
+        int pauseBetweenNotes = noteDuration * 1.30;
+        delay(pauseBetweenNotes);
+      }
+      beep = 0;
+      break;  
+     }
+
+In order to program the HC-06 Bluetooth module to function in a different way based of of various commands, I used a switch case statement. The commands that this statement accepts are q (forward), w (backward), e (stop), h (play toon). Each one of these commands are sent from the ardudroid app and received with the bluetooth transeiver via serial communication. under command "q" it can be seen that dir1PinA is set to low and dir2PinA is set to high. Each one of these pins reprsent the in1 and in2 pins on the H-Bridge motor driver. Therefore by setting one to low and the other to high, I am able to make the puppy move forward. Also programmed into this command is the nose LED turning on and the speaker playing a note sequence. 
+
+For 'w'reversed which pins on the H-Bridge were high, and which were low. By doing this, I was able to make my puppy
