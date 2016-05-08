@@ -1,6 +1,8 @@
 --Zachary McQuigg
 
-In 1997 the patent for Bluetooth technology was filed. Since then, this invention has boomed and can now be found in many, if not most, modern electronic devices. These devices range from cellphones, to televisions, to video game systems, and more. Bluetooth technology has given us a way to communicate wirelessly between electronic devices. With the use of Bluetooth technology, a new angle has been opened up for embedded systems.
+# WHY USE BLUETOOTH?
+
+In 1997 the patent for Bluetooth technology was filed. Since then, this invention has boomed and can now be found in many, if not most, modern electronic devices. These devices range from cellphones, to televisions, to video game systems, and more. Bluetooth technology has given us a way to communicate wirelessly between electronic devices. With the use of Bluetooth technology, a new angle has been opened for embedded systems.
 
 # WHAT I DID
 For this project, I took apart and modified the following remote controlled puppy toy for children:
@@ -79,7 +81,7 @@ After completing the project, I was very pleased with the resulting outcome. Eve
 
 All these function can be seen working properly in my video demo.
 
-The Code
+# The Code
 While there were some struggles throughout the programming of this device, I was able to solve all the problems I had. In order to better explain the code I will show specific snippets and explain them.
 
 The Commands:
@@ -123,8 +125,48 @@ The Commands:
       }
       beep = 0;
       break;  
-     }
+    }
 
-In order to program the HC-06 Bluetooth module to function in a different way based of of various commands, I used a switch case statement. The commands that this statement accepts are q (forward), w (backward), e (stop), h (play toon). Each one of these commands are sent from the ardudroid app and received with the bluetooth transeiver via serial communication. under command "q" it can be seen that dir1PinA is set to low and dir2PinA is set to high. Each one of these pins reprsent the in1 and in2 pins on the H-Bridge motor driver. Therefore by setting one to low and the other to high, I am able to make the puppy move forward. Also programmed into this command is the nose LED turning on and the speaker playing a note sequence. 
+In order to program the Bluetooth module to receive commands and direct the Arduino to control the various components, I used a switch case statement. The commands that this statement accepts are q (forward), w (backward), e (stop), h (play toon). These are just the commands I programmed, but any letter can be used. Each one of these commands are transmitted from the ardudroid app and received with the Bluetooth transceiver via serial communication. 
 
-For 'w'reversed which pins on the H-Bridge were high, and which were low. By doing this, I was able to make my puppy
+Under command 'q' it can be seen that dir1PinA is set to low and dir2PinA is set to high. Each one of these pins represent the in1 and in2 pins on the H-Bridge motor driver. Therefore, by setting one to low and the other to high, I am able to make the puppy move forward. Also programmed into this command is the nose LED turning on and the speaker playing a note sequence. 
+
+For command 'w', I reversed which pins on the motor driver were high, and which were low. By doing this, I was able to make my puppy go in reverse instead. Along with this, I made the puppy beep and blink the LED within his nose. These two actions required me to find a solution without the use of the "delay()" function. The reason for not using delay() is because that funtion pauses the program for the time specified. Therefore, while the puppy was in between beeps, I was unable to send it a new command, which caused a lot of issues. I explain how I fixed this issue further down in the report.
+
+For command 'e', I simply set each pin on the motor driver to low, which in turn stops the DC motor.
+
+For command 'h', I set up a small musical tone sequence to be outputted on the speaker. The actual tone I am playing there is the beginning part of _Concering Hobbits_ from the _Lord of The Rings_, but it is kind of hard to tell since I was only able to play one note at a time. The reason I programmed the note sequence was to give the speaker some more functionality. How I programmed this was pretty simple. I had an array of notes and another array of note duration. By setting up a for loop the looped once for every note, I was able to output these notes to the speaker using the tone() function. This same technique was also used for the tone sequence under command 'q'.
+
+No delay beep cycle:
+ 
+    unsigned long currentTime = millis();
+    if (currentTime - previousTime >= interval) {
+      previousTime = currentTime;
+
+      if (check == 0) {
+        check = 1;
+      } 
+      else {
+        check = 0;
+      }  
+    }
+    if (beep == 1){
+      if (check == 1) {
+        digitalWrite(7, HIGH);
+        tone(6, NOTE_B3);
+      } 
+      else {
+        noTone(6);
+        digitalWrite(7, LOW);
+      }
+    }
+    else{
+      noTone(6);
+      digitalWrite(7, LOW);
+    }
+
+In order to not use a delay when beeping and blinking the LED while the puppy moves in reverse, I had to use the function, millis(). What this function does is count the time in millisecond that the Arduino has been running the current program. By setting a 'currentTime' variable equal to this function and updating a 'previousTime' function with 'currentTime', I was able to devise the algorithm I needed to rid the 'w' command from using delay. Each time the currentTime - previousTime is greated that or equal to an interval that I set to 500 milliseconds earlier in the program, a 'check' variable is either set to 1 or 0. When this is set to 1, the beep and blink will output, but there is one more thing I had to take into consideration. I had to find a way to stop this sequence from happening when a new command was transmitted, to I created a 'beep' variable. In every command except for 'w', I set 'beep' to 0. In 'w', I set this variable to 1, which I used, along with 'check', to begin the beep cycle.
+
+# CONCLUSION
+
+This project was a great success. I had fun doing and and am very pleased with the results that I got. Every function that I wanted the puppy to have was implemented and is working correctly. It felt great to have this project come out as a success and has allowed me to appreciate embedded systems that much more.
