@@ -7,7 +7,7 @@
 5: [RESULTS](https://github.com/zachM94/Final-Project/wiki/Final-Report#results)  
 6: [THE CODE](https://github.com/zachM94/Final-Project/wiki/Final-Report#the-code)  
 7: [CONCLUSION](https://github.com/zachM94/Final-Project/wiki/Final-Report#conclusion)  
-8: [REFERENCES](https://github.com/zachM94/Final-Project/wiki/Final-Report/_edit#references)  
+8: [REFERENCES](https://github.com/zachM94/Final-Project/wiki/Final-Report#references)  
 
 # WHY USE BLUETOOTH?
 
