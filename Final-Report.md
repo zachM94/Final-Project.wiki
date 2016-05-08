@@ -71,7 +71,7 @@ All the required wiring can easily be seen by looking at this diagram:
 **The Finished Product Once Put Back Together:**
 ![](https://raw.githubusercontent.com/wiki/zachM94/Final-Project/Finished Puppy.jpg)
 
-# Results
+# RESULTS
 After completing this project, I was very pleased with the resulting outcome. Everything that I wanted the puppy toy to do was accomplished. When working on this project, one of the biggest roadblocks I hit was making the speaker beep as the toy went in reverse. The problem I had initially was I could not use a delay within my code to turn the beeping sound on and off. I had to find a solution to this problem that worked without using delay. In the code section I explain how I solved this problem. For the most part though, the programming and wiring of this device went rather smoothly. The main functions that it has are as follows:
 
 1:  
@@ -91,7 +91,7 @@ After completing this project, I was very pleased with the resulting outcome. Ev
 
 All these function can be seen working properly in my video demo.
 
-# The Code
+# THE CODE
 While there were some struggles throughout the programming of this device, I was able to solve all the problems I had. In order to better explain the code I will show specific snippets and explain them.
 
 **The Commands:**
