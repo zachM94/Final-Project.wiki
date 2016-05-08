@@ -1,5 +1,13 @@
 --Zachary McQuigg
 
+1: [WHY USE BLUETOOTH?](https://github.com/zachM94/Final-Project/wiki/Final-Report#why-use-bluetooth)  
+2: [WHAT I DID](https://github.com/zachM94/Final-Project/wiki/Final-Report#what-i-did)  
+3: [COMPONENTS AND COST](https://github.com/zachM94/Final-Project/wiki/Final-Report#components-and-cost)  
+4: [THE WIRING](https://github.com/zachM94/Final-Project/wiki/Final-Report#the-wiring)  
+5: [RESULTS](https://github.com/zachM94/Final-Project/wiki/Final-Report#results)  
+6: [THE CODE](https://github.com/zachM94/Final-Project/wiki/Final-Report#the-code)  
+7: [CONCLUSION](https://github.com/zachM94/Final-Project/wiki/Final-Report#conclusion)  
+
 # WHY USE BLUETOOTH?
 
 In 1997 the patent for Bluetooth technology was filed. Since then, this invention has boomed and can now be found in many, if not most, modern electronic devices. These devices range from cellphones, to televisions, to video game systems, and more. Bluetooth technology has given us a way to communicate wirelessly between electronic devices. With the use of Bluetooth technology, a new angle has been opened for embedded systems.
