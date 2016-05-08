@@ -185,8 +185,14 @@ This project was a great success. I had fun doing it and am very pleased with th
 
 # REFERENCES
 
--- [http://www.tech.dmu.ac.uk/~mgongora/Resources/L298N.pdf](http://www.tech.dmu.ac.uk/~mgongora/Resources/L298N.pdf)  
--- [https://www.olimex.com/Products/Components/RF/BLUETOOTH-SERIAL-HC-06/resources/hc06.pdf](https://www.olimex.com/Products/Components/RF/BLUETOOTH-SERIAL-HC-06/resources/hc06.pdf)  
--- [http://www.techbitar.com/ardudroid-simple-bluetooth-control-for-arduino-and-android.html](http://www.techbitar.com/ardudroid-simple-bluetooth-control-for-arduino-and-android.html)  
--- [https://www.arduino.cc/en/Tutorial/BlinkWithoutDelay](https://www.arduino.cc/en/Tutorial/BlinkWithoutDelay)  
--- [http://www.tinkernut.com/2014/03/arduino-bluetooth-basics/](http://www.tinkernut.com/2014/03/arduino-bluetooth-basics/)
+
+"ArduDroid: A Simple 2-Way Bluetooth-based Android Controller for Arduino." Techbitar.com. 30 Oct. 2013. Web. 16 Apr. 2016.
+
+"ARDUINO BLUETOOTH BASICS." Tinkernut.com. Web. 16 Apr. 2016.
+
+"Blink Without Delay." Arduino.cc. 28 July 2015. Web. 1 May 2016.
+
+"BLUETOOTH-SERIAL-HC-06." Olimex.com. Guangzhou HC Information Technology Co. Web. 14 Apr. 2016. <[https://www.olimex.com/Products/Components/RF/BLUETOOTH-SERIAL-HC-06/resources/hc06.pdf](https://www.olimex.com/Products/Components/RF/BLUETOOTH-SERIAL-HC-06/resources/hc06.pdf)>.
+
+"DUAL FULL-BRIDGE DRIVER." Tech.dmu.ac.uk. STMicroelectronics, Jan. 2000. Web. 14 Apr. 2016. <[http://www.tech.dmu.ac.uk/~mgongora/Resources/L298N.pdf](http://www.tech.dmu.ac.uk/~mgongora/Resources/L298N.pdf)>.
+
