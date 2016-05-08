@@ -38,7 +38,7 @@ By sending text commands from my phone to the Bluetooth module, I am able to con
 [Blue LED](https://www.superbrightleds.com/moreinfo/component-leds/5mm-blue-led-30-degree-viewing-angle-4600-mcd/267/1194/?utm_source=googlebase&utm_medium=base&utm_content=RL5-B4630&utm_campaign=GoogleBaseChild&gclid=Cj0KEQjwx7u5BRC1lePz2biJpIYBEiQA-ZeDmrGkVhf1kOAuqBxFh-FIDMb0g0-TYVUNZNBu46B4i90aAn-c8P8HAQ) -- $0.72  
 [Wires](http://www.amazon.com/Yueton-Multicolored-Female-Breadboard-Jumper/dp/B013DSZE8I/ref=sr_1_2?ie=UTF8&qid=1462130860&sr=8-2&keywords=arduino+wires) -- $8.99, 120pcs  
 
-Total Cost: ~$77.16
+Total Cost: ~$77.16  
 **ALSO REQUIRED:**  
 -- Bluetooth Compatible Android Phone  
 -- Ardudroid App Found on Google Play
