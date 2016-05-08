@@ -184,7 +184,7 @@ This project was a great success. I had fun doing it and am very pleased with th
 
 # REFERENCES
 
-[http://www.tech.dmu.ac.uk/~mgongora/Resources/L298N.pdf](http://www.tech.dmu.ac.uk/~mgongora/Resources/L298N.pdf)  
-[https://www.olimex.com/Products/Components/RF/BLUETOOTH-SERIAL-HC-06/resources/hc06.pdf](https://www.olimex.com/Products/Components/RF/BLUETOOTH-SERIAL-HC-06/resources/hc06.pdf)  
-[http://www.techbitar.com/ardudroid-simple-bluetooth-control-for-arduino-and-android.html](http://www.techbitar.com/ardudroid-simple-bluetooth-control-for-arduino-and-android.html)  
-[https://www.arduino.cc/en/Tutorial/BlinkWithoutDelay](https://www.arduino.cc/en/Tutorial/BlinkWithoutDelay)  
+-- [http://www.tech.dmu.ac.uk/~mgongora/Resources/L298N.pdf](http://www.tech.dmu.ac.uk/~mgongora/Resources/L298N.pdf)  
+-- [https://www.olimex.com/Products/Components/RF/BLUETOOTH-SERIAL-HC-06/resources/hc06.pdf](https://www.olimex.com/Products/Components/RF/BLUETOOTH-SERIAL-HC-06/resources/hc06.pdf)  
+-- [http://www.techbitar.com/ardudroid-simple-bluetooth-control-for-arduino-and-android.html](http://www.techbitar.com/ardudroid-simple-bluetooth-control-for-arduino-and-android.html)  
+-- [https://www.arduino.cc/en/Tutorial/BlinkWithoutDelay](https://www.arduino.cc/en/Tutorial/BlinkWithoutDelay)  
