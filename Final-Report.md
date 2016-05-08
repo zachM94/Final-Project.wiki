@@ -39,6 +39,7 @@ By sending text commands from my phone to the Bluetooth module, I am able to con
 [Wires](http://www.amazon.com/Yueton-Multicolored-Female-Breadboard-Jumper/dp/B013DSZE8I/ref=sr_1_2?ie=UTF8&qid=1462130860&sr=8-2&keywords=arduino+wires) -- $8.99, 120pcs  
 
 Total Cost: ~$77.16  
+
 **ALSO REQUIRED:**  
 -- Bluetooth Compatible Android Phone  
 -- Ardudroid App Found on Google Play
