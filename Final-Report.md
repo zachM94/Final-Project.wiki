@@ -6,7 +6,8 @@
 4: [THE WIRING](https://github.com/zachM94/Final-Project/wiki/Final-Report#the-wiring)  
 5: [RESULTS](https://github.com/zachM94/Final-Project/wiki/Final-Report#results)  
 6: [THE CODE](https://github.com/zachM94/Final-Project/wiki/Final-Report#the-code)  
-7: [CONCLUSION](https://github.com/zachM94/Final-Project/wiki/Final-Report#conclusion)  
+7: [CONCLUSION](https://github.com/zachM94/Final-Project/wiki/Final-Report#conclusion)
+8: [REFERENCES](https://github.com/zachM94/Final-Project/wiki/Final-Report/_edit#references)  
 
 # WHY USE BLUETOOTH?
 
@@ -40,7 +41,7 @@ By sending text commands from my phone to the Bluetooth module, I am able to con
 Total Cost: ~$77.16
 **ALSO REQUIRED:**  
 -- Bluetooth Compatible Android Phone  
--- Ardudroid App  
+-- Ardudroid App Found on Google Play
 
 # THE WIRING
 The wiring required for this project is rather straight forward. I will start by explaining the H-Bridge motor driver. The motor driver is capable of driving two DC motors. The reason for using an H-Bridge is to be able to control a DC motor in both directions. This gives the puppy the ability to move forward, as well a backwards. The motor driver that I chose to use is capable of operating at 5V - 35V, however in my case, I am using 9 volts. On the chip, there is a pin slot labeled 12V. It is here that the positive terminal of the 9V battery clip needs to be plugged into. The negative terminal, of course, needs to be plugged into the slot labeled "GND". It is also important to note that another wire connecting the GND on the Arduino Uno to the GND on the motor driver must also be used. there are two other wires also attached to the Arduino. The first is labeled as "in1" on the H-Bridge, and must go to IO pin 4 on the Arduino, while the second is labeled as "in2" on the H-Bridge, and must go to IO pin 5 on the Arduino. If these wires are plugged into any other pins on the Arduino, then the necessary changes must be made within the code. Wiring the DC motor to the H-Bridge is simple. I plugged the negative terminal on the DC motor into "OUTA1", and the positive terminal into "OUTA2". However, This can be reversed, as long as it is programmed accordingly. 
@@ -180,3 +181,10 @@ In order to not use a delay when beeping and blinking the LED while the puppy mo
 # CONCLUSION
 
 This project was a great success. I had fun doing it and am very pleased with the results that I got. Every function that I wanted the puppy to have was implemented and is working correctly. It felt great to have this project come out as a success and has allowed me to appreciate embedded systems that much more.
+
+# REFERENCES
+
+[http://www.tech.dmu.ac.uk/~mgongora/Resources/L298N.pdf](http://www.tech.dmu.ac.uk/~mgongora/Resources/L298N.pdf)  
+[https://www.olimex.com/Products/Components/RF/BLUETOOTH-SERIAL-HC-06/resources/hc06.pdf](https://www.olimex.com/Products/Components/RF/BLUETOOTH-SERIAL-HC-06/resources/hc06.pdf)  
+[http://www.techbitar.com/ardudroid-simple-bluetooth-control-for-arduino-and-android.html](http://www.techbitar.com/ardudroid-simple-bluetooth-control-for-arduino-and-android.html)  
+[https://www.arduino.cc/en/Tutorial/BlinkWithoutDelay](https://www.arduino.cc/en/Tutorial/BlinkWithoutDelay)  
